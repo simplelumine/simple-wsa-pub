@@ -1,0 +1,16 @@
+# Local build, staging & binary release staging directories (never committed to Git)
+.staging/
+.builder/
+release-assets/
+
+# Binary artifacts & disk images
+*.7z
+*.zip
+*.vhdx
+*.img
+*.msix
+*.msixbundle
+*.exe
+*.dll
+*.lib
+*.def
